@@ -1,0 +1,16 @@
+# Ambiente Python 3.10 — TF 2.10 com suporte GPU via DirectML (Windows)
+# Nao precisa do CUDA Toolkit — usa DirectX 12 nativo do Windows
+#
+# Instalacao:
+#   python3.10 -m venv venv310
+#   venv310\Scripts\pip install -r requirements_310.txt
+
+tensorflow==2.10.0
+tensorflow-directml-plugin==0.4.0.dev230202
+numpy>=1.24,<2.0
+Pillow>=9.5
+scikit-learn>=1.3
+scikit-image>=0.21
+scipy>=1.10
+matplotlib>=3.7
+tifffile>=2023.1

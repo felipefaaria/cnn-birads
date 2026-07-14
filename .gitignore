@@ -1,0 +1,28 @@
+# ==== Ambiente virtual / Python ====
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ==== Datasets (imagens BI-RADS, muito pesados p/ GitHub) ====
+dataset_bruto/
+dataset_org/
+dataset_organizado/
+
+# ==== Pesos de modelos treinados (211 MB > limite de 100 MB do GitHub) ====
+# Mantemos apenas os JSONs de metricas/historico e os .npy de rotulos.
+modelos/*.keras
+modelos/*.h5
+modelos/*.weights.h5
+
+# ==== Logs e temporarios ====
+*.log
+launch.log
+
+# ==== SO ====
+.DS_Store
+Thumbs.db
+desktop.ini
